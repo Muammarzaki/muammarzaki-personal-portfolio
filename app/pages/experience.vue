@@ -6,6 +6,15 @@ usePageSeo({
   description:
     'Explore Muammar Zaki’s professional experience in backend engineering and Android development, from undergraduate gRPC research and hackathon awards to leading software projects.',
   imageAlt: 'Muammar Zaki — Software Engineering Experience',
+  keywords: [
+    'Muammar Zaki',
+    'software engineering experience',
+    'backend engineering',
+    'Android development',
+    'gRPC research',
+    'Kotlin',
+    'software projects',
+  ],
 })
 </script>
 

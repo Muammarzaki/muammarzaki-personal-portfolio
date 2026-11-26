@@ -3,8 +3,10 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineNuxtConfig({
     compatibilityDate: '2025-07-15',
+    devtools: {enabled: true},
     css: ['~/assets/css/main.css'],
     vite: {
+        devtools: {enabled: true},
         plugins: [
             tailwindcss()
         ]
@@ -71,8 +73,9 @@ export default defineNuxtConfig({
         url: 'https://muammarzaki.tech',
         name: 'Muammar Zaki',
         description:
-            'Software engineer specializing in reliable backend systems and modern Android applications, with a focus on clean architecture, scalable solutions, and thoughtfully engineered software.',
+            'Portfolio of Muammar Zaki, a backend software engineer and Android developer working with Spring Boot, NestJS, Kotlin, and Jetpack Compose.',
         defaultLocale: 'en',
+        indexable: true,
         trailingSlash: false
     },
     app: {

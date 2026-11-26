@@ -10,6 +10,7 @@ useSchemaOrg([
     description: site.description,
     url: site.url,
     inLanguage: 'en',
+    publisher: { '@id': `${site.url}/#person` },
   }),
   definePerson({
     '@id': `${site.url}/#person`,

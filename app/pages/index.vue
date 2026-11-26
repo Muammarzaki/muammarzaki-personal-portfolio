@@ -5,8 +5,19 @@ import education from '@/assets/json/education.json'
 usePageSeo({
   title: 'Muammar Zaki | Backend & Android Engineer',
   description:
-    'Software engineer specializing in reliable backend systems and modern Android applications with Spring Boot, NestJS, Kotlin, and Jetpack Compose.',
+    'Muammar Zaki is a software engineer who builds backend systems and Android apps with Spring Boot, NestJS, Kotlin, and Jetpack Compose.',
   imageAlt: 'Muammar Zaki — Backend & Android Engineer',
+  keywords: [
+    'Muammar Zaki',
+    'backend engineer',
+    'Android developer',
+    'Spring Boot',
+    'NestJS',
+    'Kotlin',
+    'Jetpack Compose',
+    'gRPC',
+    'REST APIs',
+  ],
 })
 
 useHead({

@@ -6,6 +6,15 @@ usePageSeo({
   description:
     'Explore Muammar Zaki’s certifications, including Dev Certification for Android (DCA), BNSP Junior Web Developer, Bangkit Academy, and Dicoding Android credentials.',
   imageAlt: 'Muammar Zaki — Credentials & Certifications',
+  keywords: [
+    'Muammar Zaki',
+    'Android certifications',
+    'Dev Certification for Android',
+    'BNSP Junior Web Developer',
+    'Bangkit Academy',
+    'Dicoding',
+    'software development credentials',
+  ],
 })
 </script>
 
