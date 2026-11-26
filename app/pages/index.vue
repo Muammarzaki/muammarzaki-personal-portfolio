@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import socialMedia from '@/data/social_media.json'
 import education from '@/data/education.json'
+import resumePdf from '@/assets/cv/resume-2026-08-21.pdf?url'
 
 usePageSeo({
   title: 'Muammar Zaki | Backend & Android Engineer',
@@ -192,6 +193,20 @@ const skillGroups = [
           <dd class="glance-val glance-val--email">
             <a href="mailto:muammarzaki2004@gmail.com" class="email-link">
               muammarzaki2004@gmail.com
+            </a>
+          </dd>
+        </div>
+
+        <div class="glance-row">
+          <dt class="glance-key">RESUME</dt>
+          <dd class="glance-val glance-val--resume">
+            <a :href="resumePdf" download="Muammar-Zaki-Resume.pdf" class="resume-download">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <line x1="12" y1="3" x2="12" y2="15" />
+                <polyline points="7 10 12 15 17 10" />
+              </svg>
+              Download PDF
             </a>
           </dd>
         </div>
@@ -514,6 +529,36 @@ const skillGroups = [
 
 .email-link:hover {
   text-decoration-color: #000000;
+}
+
+.glance-val--resume {
+  display: flex;
+  align-items: center;
+}
+
+.resume-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-block-size: 2.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  background: #000000;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.resume-download:hover {
+  background: #262626;
+}
+
+.resume-download:focus-visible {
+  outline: 3px solid #525252;
+  outline-offset: 3px;
 }
 
 .education-section {
