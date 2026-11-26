@@ -3,7 +3,6 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineNuxtConfig({
     compatibilityDate: '2025-07-15',
-    devtools: {enabled: true},
     css: ['~/assets/css/main.css'],
     vite: {
         plugins: [
@@ -16,14 +15,34 @@ export default defineNuxtConfig({
     experimental: {
         payloadExtraction: true
     },
+    routeRules: {
+        '/': {prerender: true},
+        '/experience': {prerender: true},
+        '/certification': {prerender: true}
+    },
+    nitro: {
+        prerender: {
+            crawlLinks: true
+        }
+    },
     modules: [['@nuxtjs/google-fonts', {
         display: 'swap',
         preload: true,
         prefetch: false,
+        preconnect: false,
+        subsets: ['latin'],
         families: {
-            'Montserrat': [400, 500, 600, 700]
+            'Archivo Black': [400],
+            Inconsolata: [500, 700],
+            Montserrat: [400, 500, 600, 700]
         }
-    }], '@nuxtjs/sitemap', '@nuxtjs/robots', '@nuxt/icon', '@nuxt/image', '@nuxtjs/seo'],
+    }], '@nuxt/image', '@nuxtjs/seo'],
+    sitemap: {
+        zeroRuntime: true
+    },
+    ogImage: {
+        enabled: false
+    },
     image: {
         quality: 70,
         format: ['avif', 'webp'],
@@ -58,13 +77,18 @@ export default defineNuxtConfig({
     },
     app: {
         head: {
+            titleTemplate: '%s | Muammar Zaki',
             htmlAttrs: {
                 lang: 'en'
             },
             meta: [
                 {
                     name: 'theme-color',
-                    content: '#030303'
+                    content: '#000000'
+                },
+                {
+                    name: 'format-detection',
+                    content: 'telephone=no, date=no, email=no, address=no'
                 }
             ],
             link: [
@@ -93,15 +117,6 @@ export default defineNuxtConfig({
                 {
                     rel: 'manifest',
                     href: '/site.webmanifest'
-                },
-                {
-                    rel: 'preconnect',
-                    href: 'https://fonts.googleapis.com'
-                },
-                {
-                    rel: 'preconnect',
-                    href: 'https://fonts.gstatic.com',
-                    crossorigin: ''
                 }
             ]
         }

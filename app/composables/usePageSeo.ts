@@ -8,7 +8,7 @@ interface PageSeoOptions {
 export function usePageSeo(options: PageSeoOptions) {
   const route = useRoute()
   const site = useSiteConfig()
-  const image = '/og-image.jpg'
+  const ogImageUrl = new URL('/og-image.jpg', site.url).toString()
   const canonicalUrl = new URL(route.path, site.url).toString()
 
   useSeoMeta({
@@ -18,8 +18,13 @@ export function usePageSeo(options: PageSeoOptions) {
     ogDescription: options.description,
     ogUrl: canonicalUrl,
     ogType: options.type ?? 'website',
-    ogImage: image,
+    ogImage: ogImageUrl,
     ogImageAlt: options.imageAlt,
+    twitterCard: 'summary_large_image',
+    twitterTitle: options.title,
+    twitterDescription: options.description,
+    twitterImage: ogImageUrl,
+    twitterImageAlt: options.imageAlt,
   })
 
   useHead({

@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import socialMedia from '@/assets/json/social_media.json'
+
 const site = useSiteConfig()
 
 useSchemaOrg([
@@ -26,20 +28,23 @@ useSchemaOrg([
       addressRegion: 'Aceh',
       addressCountry: 'ID',
     },
-    sameAs: [
-      'https://github.com/muammarzaki',
-      'https://linkedin.com/in/muammar-zaki-b6387a2a0',
-      'https://www.instagram.com/marsal_mc',
-    ],
+    sameAs: socialMedia.map(item => item.url),
     knowsAbout: [
       'Spring Boot',
       'NestJS',
       'Kotlin',
       'Jetpack Compose',
+      'Java',
+      'Nuxt.js',
+      'Vue',
       'RESTful API',
+      'gRPC',
+      'PostgreSQL',
+      'MySQL',
+      'MongoDB',
+      'Docker',
       'Android Development',
       'Backend Development',
-      'gRPC',
       'Microservices Architecture',
     ],
   }),
@@ -47,11 +52,14 @@ useSchemaOrg([
 </script>
 
 <template>
-  <div class="min-h-screen flex flex-col">
-    <Navbar/>
-    <main class="flex-1">
-      <slot/>
+  <div class="min-h-screen flex flex-col bg-white text-[#0a0a0a]">
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+    <header>
+      <Navbar />
+    </header>
+    <main id="main-content" tabindex="-1" class="flex-1 focus:outline-none">
+      <slot />
     </main>
-    <Footer class="mt-auto pt-3"/>
+    <Footer />
   </div>
 </template>

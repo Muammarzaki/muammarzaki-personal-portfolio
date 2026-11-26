@@ -1,16 +1,47 @@
 [
   {
+    "period": "2022 - 2026",
+    "category": "DEGREE",
     "degree": "B.Sc. in Information Technology (S.Kom)",
     "institution": "Universitas Islam Negeri Ar-Raniry Banda Aceh",
-    "period": "2022 – 2026",
-    "detail": "Faculty of Science and Technology · GPA 3.78/4.00 — Cum Laude · Graduated May 2026",
-    "logo": "logo-uin-ar-raniry.jpg"
+    "logo": "logo-uin-ar-raniry.jpg",
+    "details": [
+      {
+        "label": "FACULTY",
+        "value": "Faculty of Science and Technology"
+      },
+      {
+        "label": "GPA",
+        "value": "3.78 / 4.00",
+        "note": "(Cum Laude)",
+        "strong": true
+      },
+      {
+        "label": "GRADUATED",
+        "value": "May 2026"
+      },
+      {
+        "label": "THESIS",
+        "value": "Implementation of gRPC as a Communication Protocol for an Android-Based Mobile Application for Early Skin Disease Detection"
+      }
+    ]
   },
   {
+    "period": "Oct 2024 - Jan 2025",
+    "category": "LEARNING PATH",
     "degree": "Bangkit Academy",
-    "institution": "led by Google, Tokopedia, Gojek & Traveloka",
-    "period": "Oct 2024 – Jan 2025",
-    "detail": "Mobile Development Learning Path · Capstone grade: A (85)",
-    "logo": "bangkit-logo.jpg"
+    "institution": "Led by Google, Tokopedia, Gojek & Traveloka",
+    "logo": "bangkit-logo.jpg",
+    "details": [
+      {
+        "label": "PATH",
+        "value": "Mobile Development Learning Path"
+      },
+      {
+        "label": "CAPSTONE",
+        "value": "Grade A (85)",
+        "strong": true
+      }
+    ]
   }
 ]

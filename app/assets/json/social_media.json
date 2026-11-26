@@ -1,15 +1,17 @@
 [
   {
-    "name": "Github",
-    "logo": "/logos/github-logo-sketch.jpg",
+    "id": "github",
+    "name": "GitHub",
     "url": "https://github.com/MuammarZaki"
-  } , {
+  },
+  {
+    "id": "linkedin",
     "name": "LinkedIn",
-    "logo": "/logos/linkedin-logo-sketch.png",
     "url": "https://linkedin.com/in/muammar-zaki-b6387a2a0"
-  }, {
+  },
+  {
+    "id": "instagram",
     "name": "Instagram",
-    "logo": "/logos/instagram-logo-sketch.png",
     "url": "https://www.instagram.com/marsal_mc_v3"
   }
 ]

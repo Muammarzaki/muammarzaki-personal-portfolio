@@ -1,0 +1,163 @@
+{
+  "dca": {
+    "eyebrow": "DEV CERTIFICATION",
+    "title": "Dev Certification for Android (DCA)",
+    "meta": [
+      { "label": "ISSUED", "value": "18 April 2025", "tabular": true },
+      { "label": "VALID THROUGH", "value": "18 April 2028", "tabular": true },
+      { "label": "CERTIFICATE ID", "value": "OXWKR3PVDG", "mono": true }
+    ],
+    "image": "/images/dca-cert.png",
+    "imageAlt": "Dev Certification for Android (DCA) certificate issued to Muammar Zaki",
+    "verifyUrl": "https://dev.id/certificate/verify/OXWKR3PVDG",
+    "verifyDisplay": "dev.id/certificate/verify/OXWKR3PVDG",
+    "areas": [
+      {
+        "label": "USER INTERFACE",
+        "value": "Creating and displaying UI that meets requirements using ConstraintLayout, DatePicker, Spinner, Custom Views, and RecyclerView."
+      },
+      {
+        "label": "DATA MANAGEMENT",
+        "value": "Managing data using database and local storage by implementing Room, Pre-Populate Database, Database Relationships, RawQuery, and Paging."
+      },
+      {
+        "label": "TASK SCHEDULING",
+        "value": "Implementing task scheduling for background operations using AlarmManager/WorkManager to display Notifications with PendingIntent."
+      },
+      {
+        "label": "DEBUGGING",
+        "value": "Finding and fixing bugs using debugging tools in Android Studio."
+      },
+      {
+        "label": "UI TESTING",
+        "value": "Creating and performing UI Testing to ensure application functionality works as expected."
+      }
+    ]
+  },
+  "bnsp": {
+    "eyebrow": "BNSP CERTIFICATION",
+    "title": "Certificate of Competence, Junior Web Developer",
+    "meta": [
+      { "label": "ISSUED", "value": "11 September 2025", "tabular": true },
+      { "label": "VALID FOR", "value": "3 years" },
+      { "label": "REG. NO.", "value": "TIK 1565 39929 2025", "mono": true }
+    ],
+    "details": [
+      {
+        "label": "AREA",
+        "value": "Web Development",
+        "note": "(Pengembangan Website)"
+      },
+      {
+        "label": "QUALIFICATION",
+        "value": "Junior Web Developer",
+        "note": "(Pengembang Web Pratama)"
+      },
+      {
+        "label": "ISSUED BY",
+        "value": "Lembaga Sertifikasi Profesi Teknologi Digital, on behalf of the Indonesian Professional Certification Authority (BNSP). Yogyakarta, 11 September 2025."
+      }
+    ],
+    "competencyUnits": [
+      { "code": "J.620100.005.02", "title": "Implementing User Interface" },
+      { "code": "J.620100.010.01", "title": "Implementing Commands Based Programming Languages Execution Text, Graphics, and Multimedia" },
+      { "code": "J.620100.015.01", "title": "Arranging Functions, Files or Other Programming Resources in a Neat Organization" },
+      { "code": "J.620100.016.01", "title": "Writing Code with Principles According to Guidelines and Best Practices" },
+      { "code": "J.620100.017.02", "title": "Implementing Structured Programming" },
+      { "code": "J.620100.019.02", "title": "Using Pre-Existing Libraries or Components" }
+    ],
+    "images": [
+      {
+        "src": "/images/bnsp.1.jpg",
+        "alt": "BNSP Certificate of Competence, Junior Web Developer, issued to Muammar Zaki",
+        "caption": "CERTIFICATE OF COMPETENCE"
+      },
+      {
+        "src": "/images/bnsp.2.jpg",
+        "alt": "BNSP list of competency units, with the holder's and certification manager's signatures",
+        "caption": "LIST OF COMPETENCY UNITS"
+      }
+    ]
+  },
+  "featuredMore": [
+    {
+      "issuer": "DICODING INDONESIA",
+      "title": "Menjadi Android Developer Expert",
+      "dates": [
+        { "label": "ISSUED", "value": "Mar 2025" },
+        { "label": "EXPIRES", "value": "Mar 2028" }
+      ],
+      "credentialId": "ID 0LZ0RJJNQP65",
+      "tag": "Android Development"
+    },
+    {
+      "issuer": "BANGKIT, LED BY GOOGLE, GOTO AND TRAVELOKA",
+      "title": "Certificate of Completion",
+      "dates": [
+        { "label": "ISSUED", "value": "Jan 2025" }
+      ],
+      "credentialId": "ID BA24/GRAD/XXIV-01/A671B4NY2594",
+      "tag": "Android Development"
+    }
+  ],
+  "androidCerts": [
+    {
+      "date": "Jan 2025",
+      "title": "Belajar Membuat Aplikasi Android dengan Jetpack Compose",
+      "meta": "Dicoding Indonesia · Expires Jan 2028 · Android Development",
+      "id": "ID 1OP82DG9QPQK"
+    },
+    {
+      "date": "Dec 2024",
+      "title": "Belajar Pengembangan Aplikasi Android Intermediate",
+      "meta": "Dicoding Indonesia · Expires Dec 2027 · Android Development",
+      "id": "ID KEXLYR6E4ZG2"
+    },
+    {
+      "date": "Nov 2024",
+      "title": "Belajar Penerapan Machine Learning untuk Android",
+      "meta": "Dicoding Indonesia · Expires Nov 2027 · Android Development",
+      "id": "ID JLX14VLGJX72"
+    },
+    {
+      "date": "Oct 2024",
+      "title": "Belajar Fundamental Aplikasi Android",
+      "meta": "Dicoding Indonesia · Expires Oct 2027 · Android Development",
+      "id": "ID 0LZ046GGKP65"
+    }
+  ],
+  "foundationCerts": [
+    {
+      "date": "Oct 2024",
+      "title": "Belajar Dasar AI",
+      "meta": "Dicoding Indonesia · Expires Oct 2027",
+      "id": "ID EYX4JGG9OZDL"
+    },
+    {
+      "date": "Sep 2024",
+      "title": "Memulai Dasar Pemrograman untuk Menjadi Pengembang Software",
+      "meta": "Dicoding Indonesia · Expires Sep 2027",
+      "id": "ID MRZMYW4Q0ZYQ"
+    },
+    {
+      "date": "Sep 2024",
+      "title": "Pengenalan ke Logika Pemrograman (Programming Logic 101)",
+      "meta": "Dicoding Indonesia · Expires Sep 2027",
+      "id": "ID QLZ9V92Q9X5D"
+    },
+    {
+      "date": "Sep 2024",
+      "title": "Belajar Dasar Git dengan GitHub",
+      "meta": "Dicoding Indonesia · Expires Sep 2027",
+      "id": "ID EYX4JQ99WZDL"
+    }
+  ],
+  "communityCerts": [
+    {
+      "date": "Nov 2026",
+      "title": "Member Resmi IMPHNEN",
+      "meta": "IMPHNEN · Member",
+      "id": "ID @muammarzaki"
+    }
+  ]
+}
