@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import socialMedia from '@/assets/json/social_media.json'
-import education from '@/assets/json/education.json'
+import socialMedia from '@/data/social_media.json'
+import education from '@/data/education.json'
 
 usePageSeo({
   title: 'Muammar Zaki | Backend & Android Engineer',
@@ -116,7 +116,7 @@ const skillGroups = [
           <div aria-hidden="true" class="orbital-ring orbital-ring--middle" />
           <div aria-hidden="true" class="orbital-ring orbital-ring--inner" />
           <NuxtPicture
-            src="/images/robot-arm-right-bg-clean.png"
+            src="/images/illustrations/robot-arm-background.png"
             format="avif,webp"
             width="500"
             height="500"

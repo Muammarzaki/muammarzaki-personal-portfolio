@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import experience from '@/assets/json/experience.json'
+import experience from '@/data/experience.json'
 
 usePageSeo({
   title: 'Experience',

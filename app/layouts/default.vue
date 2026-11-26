@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import socialMedia from '@/assets/json/social_media.json'
+import socialMedia from '@/data/social_media.json'
 
 const site = useSiteConfig()
 

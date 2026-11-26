@@ -7,7 +7,7 @@
       { "label": "VALID THROUGH", "value": "18 April 2028", "tabular": true },
       { "label": "CERTIFICATE ID", "value": "OXWKR3PVDG", "mono": true }
     ],
-    "image": "/images/dca-cert.png",
+    "image": "/images/certificates/dca-certificate.png",
     "imageAlt": "Dev Certification for Android (DCA) certificate issued to Muammar Zaki",
     "verifyUrl": "https://dev.id/certificate/verify/OXWKR3PVDG",
     "verifyDisplay": "dev.id/certificate/verify/OXWKR3PVDG",
@@ -68,12 +68,12 @@
     ],
     "images": [
       {
-        "src": "/images/bnsp.1.jpg",
+        "src": "/images/certificates/bnsp-certificate.jpg",
         "alt": "BNSP Certificate of Competence, Junior Web Developer, issued to Muammar Zaki",
         "caption": "CERTIFICATE OF COMPETENCE"
       },
       {
-        "src": "/images/bnsp.2.jpg",
+        "src": "/images/certificates/bnsp-competency-units.jpg",
         "alt": "BNSP list of competency units, with the holder's and certification manager's signatures",
         "caption": "LIST OF COMPETENCY UNITS"
       }

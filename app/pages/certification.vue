@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import certs from '@/assets/json/certifications.json'
+import certs from '@/data/certifications.json'
 
 usePageSeo({
   title: 'Credentials & Certifications',
